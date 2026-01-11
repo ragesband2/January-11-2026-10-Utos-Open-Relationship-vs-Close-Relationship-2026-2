@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Utos: Open Relationship vs Close Relationship (2026)</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Kanit', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #ff6b6b, #feca57, #48dbfb, #ff9ff3);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: gradient 5s ease infinite;
+            background-size: 200% 200%;
+        }
+        
+        .year {
+            font-size: 1.5rem;
+            color: #feca57;
+            font-weight: 700;
+        }
+        
+        .reasons-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 15px;
+            margin-top: 30px;
+        }
+        
+        .reason-row {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .reason-row:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .reason-number {
+            width: 80px;
+            padding: 20px;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #ff6b6b;
+            text-align: center;
+            border-top-left-radius: 15px;
+            border-bottom-left-radius: 15px;
+            background: rgba(255, 107, 107, 0.1);
+        }
+        
+        .reason-content {
+            padding: 20px;
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+        
+        .image-container {
+            width: 150px;
+            height: 150px;
+            overflow: hidden;
+            border-radius: 15px;
+            margin: 20px auto;
+        }
+        
+        .reason-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: all 2s ease;
+            filter: hue-rotate(0deg) saturate(100%);
+        }
+        
+        .reason-image:hover {
+            filter: hue-rotate(90deg) saturate(150%);
+            transform: scale(1.1);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+        }
+        
+        .voice-controls {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .voice-btn {
+            padding: 10px 20px;
+            background: linear-gradient(90deg, #ff6b6b, #feca57);
+            border: none;
+            border-radius: 30px;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .voice-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+        }
+        
+        .voice-btn.active {
+            background: linear-gradient(90deg, #48dbfb, #0abde3);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        @keyframes gradient {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        
+        .speaking-indicator {
+            display: none;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            margin-top: 10px;
+        }
+        
+        .speaking-indicator.active {
+            display: flex;
+        }
+        
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: #48dbfb;
+            animation: pulse 1.5s infinite ease-in-out;
+        }
+        
+        .dot:nth-child(1) {
+            animation-delay: -0.32s;
+        }
+        
+        .dot:nth-child(2) {
+            animation-delay: -0.16s;
+        }
+        
+        @keyframes pulse {
+            0%, 80%, 100% {
+                transform: scale(0);
+                opacity: 0.5;
+            }
+            40% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Ang rason kung bakit ayoko na sa monogamy era, bigamy era, ex era o kung ano man yun may 10 utos kung bakit gusto ko na pumasok sa open relationship vs close relationship
+</h1>
+            <div class="year">Vision 2026</div>
+        </header>
+        
+        <main>
+            <div class="voice-controls">
+                <button id="maleVoiceBtn" class="voice-btn">Lalaki Boses</button>
+                <button id="femaleVoiceBtn" class="voice-btn">Babae Boses</button>
+            </div>
+            
+            <table class="reasons-table">
+                <tr class="reason-row" data-text="Una, dahil sa emotional draining. Hindi na kami para sa isa't-isa. Ang desisyon ng babae kung magiging kasintahan niya, siya talaga ang may hawak sa puso ko kung utak pala ang kinuha niya sa akin. 50/50 wasak ang aming nararamdaman sa isa't-isa, hindi kami compatible, kaya walang forever sa kanya.">
+                    <td class="reason-number">1</td>
+                    <td class="reason-content">
+                        <div>Una kasi ng dahil sa emotional draining hindi na kami para sa isat-isa ang desisyon ni babae kung magiging kasintahan nyako sya talaga ang may hawak sa puso ko kung utak pala ang kinuha nya sakin. 50/50 wasak ang aming nararamdaman sa isat-isa hindi kami compatible kaya walang forever sa kanya 
+</div>
+                        <div class="image-container">
+                            <img src="https://picsum.photos/seed/emotional/300/300.jpg" alt="Emotional draining" class="reason-image">
+                        </div>
+                        <div class="speaking-indicator">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="reason-row" data-text="Pangalawa, huwag kang pumayag sa hanggang magkaibigan na lang tayo. Kung yung mga best friends nga na hindi naging magkarelasyon nagkahiwalay, paano pa kaya yung months, years na walang closure. Bagsak iyan, itapon na sa ere kasi sa kanya na rin mismo nagmumula kung pwede ba siya maging more than friends.">
+                    <td class="reason-number">2</td>
+                    <td class="reason-content">
+                        <div>Wag ka papayag sa hanggang magkaibigan nalang tayo kung yung mga best friends nga na hindi naging magkarelasyon nagkahiwalay pano pa kaya yung months, years na walang closure. Bagsak nayan itapon na sa ere kasi sa kanya narin mismo nagmumula kung pwede ba sya maging more than friends pero no term such things as platonic relationship, friendzones, break ups na paulit-ulit, katangahan 101, at kung walang porn iwan si ex hanap ako iba. Mali yun its bullshit kung gusto mo dumami mga kaibigan mong mga babae. Matuto ka mangalahati timplahin mo mga utak nila para sa ganun kung mahulog ako sa kanila sila magdecide kung puso ba o utak ang papaganahin. Basta single safe pero kapag may sabit ayaw ko na. Kasi in first place hindi naging kami. Pinagtagpo pero tinadhana nalang sa iba. Kaya 1 - 1 = tanga ihanda mo na ang puso mo kung committed relationship sya sakin. Sya sumugal kapag lalaki nanligaw sya tanga hindi si ex
+</div>
+                        <div class="image-container">
+                            <img src="https://picsum.photos/seed/friends/300/300.jpg" alt="Just friends" class="reason-image">
+                        </div>
+                        <div class="speaking-indicator">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="reason-row" data-text="Pangatlo, mahalaga ang loyalty at trust sa mga relasyon. Ang loyalty para sa akin kapag malawak ang pag-iisip mo sa mga bagay-bagay, hindi madali masira iyan. Edi ang tunay na nagmamahal ay nagtitiwala. Kung selos ang pinairal ni ex, hanap siya ng iba, wag ka mag-stay kung ayaw mo na kasi kapag ang trust ay nasira, mahirap na iyan ibalik. Utak ang problema, hindi puso.">
+                    <td class="reason-number">3</td>
+                    <td class="reason-content">
+                        <div>Ok lang mag-open up tungkol sa past basta green flag tayo basta lahat sila mga single safe sa party pero kung lahat sila taken matakot ka nga kasi kapag nakarating ito kayna third wheel boyfriends ha sasabihin ano na ba status natin. Ex mo ba ito akala ko ba break na kayo bakit kayo parin. Tapos kapag si ex girlfriends nagloko sabi tropa lang kami hindi naman naging kami. Ang tawag sayo tanga hindi makamove on. Kaya kung makikipagkaibigan ka sa ibang mga babae. Lahat sila may gusto sayo kasi kapag wala silang gusto sayo 2 choices lang yan. Kapag puso pinairal single may chance yung mga crushes mo sila manligaw para lahat sila loyal maging kabit. Pero kapag yung mga single girls naging girlfriends o nangaliwa at nangalunya sa kanila don’t expect sa reality hindi na talaga pwede kasi wala na silang boundaries sayo. Once nahulog tanga ka na. Pero kung kinalimutan mo nayan gamit ng utak mo madali ka nang makakamove forward hanap ka iba iwan mo na silang ex hayop wala ka ng mapapala sa party. The die is cast kapag tapos na yung chapter iwan mo nayan kasi may iba nayan. </div>
+                        <div class="image-container">
+                            <img src="https://picsum.photos/seed/trust/300/300.jpg" alt="Loyalty and trust" class="reason-image">
+                        </div>
+                        <div class="speaking-indicator">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="reason-row" data-text="Pang-apat, ang babae ang dapat magsimula ng relasyon. Kung babae ang manliligaw, edi sana hindi na lang ako nag-1 is to 1, dapat polygamy na kami. Kasi hindi mo nga alam kung tatagal ba ang relasyon na binubuo ninyo. Kung sex lang pala habol ng isang lalaki, e di dapat babae na lang manligaw para kung sex pala ang habol niya, hindi kami mag-aaway niyan at magkakasundo na lang kami.">
+                    <td class="reason-number">4</td>
+                    <td class="reason-content">
+                        <div>Mahalaga ang loyalty at trust sa mga relasyon ang loyalty para sakin kapag malawak ang pag-iisip mo sa mga bagay bagay hindi madali masira yun edi ang tunay na nagmamahal ay nagtitiwala kung selos ang pinairal ni ex hanap sya ng iba wag ka magstay kung ayaw mo na kasi kapag ang trust nasira yun ay mahirap ng ibalik utak ang problema hindi puso. Ngayon kung puso na ang papairalin ng mga karelasyon mo safe sila sa party walang sabit. Pero kapag yung ibang babae nagkaroon ng 2 choices na may boyfriend sya habang nirebound ka na kaagad nyan sa ere ang 2 choices nyan is either aayusin mo yan o hindi. Kapag hindi nya inayos yung kalokohan na ito at nakarating kayna third wheel ang lahat ng sikreto sakin. Kapag ako napaaway sa kanya 2 choices mamili ka sa dalawa ako parin ba o sya. Kapag sina ex girlfriends nalito kung sino pipiliin matic move on nako kung hindi sya nakakamove on agad bahala sya sa buhay nya. Accept ko nalang ang reality na stuck na sya habambuhay sa past at ako masaya nako sa mga bagong taon vs bagong ex para bagong simula babalikan pa ba si ex hindi na. Kapag sya nakipagbreak ako narin makikipagbreak sa kanya period. 
+</div>
+                        <div class="image-container">
+                            <img src="https://picsum.photos/seed/initiate/300/300.jpg" alt="Women initiate" class="reason-image">
+                        </div>
+                        <div class="speaking-indicator">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="reason-row" data-text="Pang-lima, kung gusto mo dumami ang mga karelasyon mo, hayaan mo silang magkagusto sa iyo. Ang hirap kasi sa mga lalaki, sila ang manliligaw habang ang babae ayaw niya magpaligaw sa iyo. Tandaan nyo, madali makakamove on ang mga lalaki kung marami pa palang isda sa dagat. Sina ex magpapadami ng kutsilyo at martilyo sa puso niya kung ayaw ang sagot, dadami exes niya kapag patay sina ex. Team utak tayo, iwan silang mga exes, hanap tayo ng marami, masaya.">
+                    <td class="reason-number">5</td>
+                    <td class="reason-content">
+                        <div>Kung gusto mo dumami ang mga karelasyon mo hayaan mo sila magkagusto sayo. Ang hirap kasi sa mga lalaki sila ang manligaw habang ang babae ayaw nya magpaligaw sayo. Kasi kung babae mambusted satin edi sana hindi nalang ako nag-1 is to 1 dapat polygamy na kami. Kasi hindi mo nga alam kung tatagal ba ang relasyon na binubuo nyo. E kasi kung sex lang pala habol ng isang lalaki e diba dapat babae nalang manligaw para kung sex pala ang habol nya hindi kami mag-aaway nyan at magkakasundo nalang kami. Kung may gusto sayo ang isang babe o higit pang mga karelasyon sila manligaw sayo. Damihin mo muna ex crushes mo para kapag walang sabit sila basta single crushes safe sa party. Para kapag utak ang katapat walang pagsisisi sa huli. Mahirap kasi sa isang relationship kapag ang puso walang consent sa isa hindi magwowork sa kabila kapag naiwan ang isa iwan na ang lahat. Kapag yung love letters nasira sa kasunduan kasalanan nila yun lahat. Kasi ang babae dapat ang pwede magcommit kung sino pipiliin nya mahalin habambuhay 2 choices kami ba o iwan nya nako hanap sya ng iba. Madali ako kausap kasi kung puso pala gusto ko sa kanya magtangahan nalang kami. Kapag hindi nya sinagot ang oo ko tanga sya hindi ko na sya mahal. Pero kung sya nanligaw sakin sasagutin ko nalang ng oo kasi kapag hindi oo ang sagot ko kasalanan ko nayun kawawa ang girl. Mali yun kung may gusto sakin yan mahalaga na yung akin ay akin. Sya magdecide kung in the relationship ba o hindi. Tandaan nyo madali makakamove on ang mga lalaki kung marami pa palang isda sa dagat sina ex magpapadami ng kutsilyo at martilyo sa puso nya kung ayaw ang sagot dadami exes nya kapag patay sina ex team utak tayo iwan silang mga exes hanap tayo ng marami masaya. 
+</div>
+                        <div class="image-container">
+                            <img src="https://picsum.photos/seed/multiple/300/300.jpg" alt="Multiple relationships" class="reason-image">
+                        </div>
+                        <div class="speaking-indicator">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="reason-row" data-text="Pang-anim, ang tunay na nagmamahal ay hindi napapagod. Ang tunay na nagmamahal, friendzones muna para maging kayo for real. Mahirap kasi kapag premature, wala pa nga kayo nun. Kapag hindi na siya loyal sa iyo, maghahanap na kaagad siya ng iba. Hint mo, age 30 para kapag may nararamdaman ka na talaga para sa mga isla, saka mo lang mamadaliin lahat. Wag lang mapressure yung babae.">
+                    <td class="reason-number">6</td>
+                    <td class="reason-content">
+                        <div>Ang tunay na nagmamahal ay hindi napapagod ang tunay na nagmamahal friendzones muna para maging kayo for real mahirap kasi kapag premature wala pa ngang kayo nun kapag hindi na sya loyal sayo maghahanap na kaagad sya ng iba. Hint mo age 30 para kapag may nararamdaman ka na talaga para sa mga isla saka mo lang mamadaliin lahat. Wag lang mapressure yung babae. Gaya nga ng sinabi ko in the first place kung para sya talaga sayo Si babae ang magfirst move ng panliligaw kasi kapag lalaki baka busted abot kasi hanggang kaibigan lang pero dapat may kabit na dapat yan ako aalis ako sa party kasalanan nya yun. Sya nakipagbreak edi nakamove on nako may papalitan nako sa ex burado kami na dapat nina third party nyan. Kung hindi kami magkakatuluyan sa huli. Ang move on ay mahirap na proseso kung puso pinairal wasak ka dyan pero kung utak ang timpla hanap nalang ng iba itapon ang sakit kasi ang gusto nina third party iwan si ex focus sa bago utak gusto nya kaya sya ganun edi mas safe kung makikikabit nalang ako sa mga single na walang kahati kasi kung si ex mangangalahati sa iba kung babalik si ex wasak na sya ayaw nina third party boyfriend yung babalikan si ex past nayun e sya tanga hindi ako. Kasi si ex nangabit kayna third party wasak na sya paulit-ulit
+</div>
+                        <div class="image-container">
+                            <img src="https://picsum.photos/seed/truelove/300/300.jpg" alt="True love" class="reason-image">
+                        </div>
+                        <div class="speaking-indicator">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="reason-row" data-text="Pang-pito, wag na talaga magpakasal. Planuhin na natin yung estilo nina Bugoy na Kokoy, maraming asawa pero kasal lahat sa puso. Dahil ang tunay na nagmamahal ay nagpaparaya kapag may mga nang-iwan, may iba, babalik sa pari basta hindi sila nangiwan, hindi sila makakamove on sa iyo. Lahat sila patay na patay sa iyo.">
+                    <td class="reason-number">7</td>
+                    <td class="reason-content">
+                        <div>Wag na talaga magpakasal planuhin na natin yung estilo nina Bugoy na Kokoy maraming asawa pero kasal lahat sa puso. Dahil ang tunay na nagmamahal ay nagpaparaya kapag may mga nang-iwan may iba babalik sa pary basta hindi sila nangiwan hindi sila makakamove on sayo. Lahat sila patay na patay sayo. Mahirap yung word na mahal kita kasi kung hindi kita mahal dapat sya tanga kasi sya nakipagbreak kaya hindi nako babalik babalik ako sa single pero taken nako sa lahat. Ang word na mahal ko sila maraming options team utak tayo hindi team puso kasi kung team puso sya tanga hindi ako kapag si ex nagbago ng nararamdaman luma nayan. Iiwan ko nayan sa ere kapag ayaw edi huwag. Kasi kung mahal nila ako ng totoo sila manligaw para hindi sila magbreak ang term na break masakit kasi dapat may iba na dapat yan. Kung mahal talaga nila ako ng tapat at totoo kahit ano man masasakit na salita na winika nya sa ere hindi sya makikipagbreak kung sya nanligaw pero kapag lalaki manligaw baka ibreak ako ni ganito tanga na si girl kung ganun. Kapag tinanggap ko yung katotohanan goodbye. Kapag si ex bumalik tapon na natin ito sa ere. Alamin kung ano nangyari sa past babalik pa ba ang tinapos na pwes ako hindi na kasi nakakapagod mahalin ang 1 is to 1 3 month rule to bagong taon bagong ex ayaw ni third party yan dadami lang exes mo lalo. 
+</div>
+                        <div class="image-container">
+                            <img src="https://picsum.photos/seed/marriage/300/300.jpg" alt="Multiple wives" class="reason-image">
+                        </div>
+                        <div class="speaking-indicator">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="reason-row" data-text="Pang-walo, kung babae gusto nila akong ligawan, 2 choices: sure ka ba na tatagal tayo? Kung oo, edi goods pero kung hindi, kasalanan niya iyan. Concubinage polygamy kami pero siya adultery na may third party si ex. Monogamy at ex bigamy, hayop sila, kaya break na tayo at hindi kami break ni polygamy. Maraming trust issues, masaya kapag sila na akin, akin. Si ex, ayawan na, hindi ka sa akin, siya tanga, hindi ako!">
+                    <td class="reason-number">8</td>
+                    <td class="reason-content">
+                        <div>Let’s say nanligaw nga yung lalaki pero dapat si babae ang green flag patay na patay sila sayo kahit ayaw bati aasa sya na yung puso nya habambuhay nayan yung forever kasi kung walang forever sagot nya sayang pinaghirapan ko kung napupunta lang lahat ng yun sa wala 
+</div>
+                        <div class="image-container">
+                            <img src="https://picsum.photos/seed/decide/300/300.jpg" alt="Women decide" class="reason-image">
+                        </div>
+                        <div class="speaking-indicator">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="reason-row" data-text="Pang-siyam, let's say nanligaw nga yung lalaki pero dapat si babae ang green flag. Patay na patay sila sa iyo kahit ayaw bati, aasa siya na yung puso niya habambuhuyan iyan, yung forever kasi kung walang forever, sagot niya, sayang pinaghirapan ko kung napupunta lang lahat ng iyan sa wala.">
+                    <td class="reason-number">9</td>
+                    <td class="reason-content">
+                        <div>Ibatas na ang polygamy lahat sila taken kasi kapag hindi taken lahat may sabit wasak sila kung silang babae lamang ang pwede manligaw hindi ka mahihirapan magmahal ng tapat at totoo. 
+</div>
+                        <div class="image-container">
+                            <img src="https://picsum.photos/seed/greenflag/300/300.jpg" alt="Green flag" class="reason-image">
+                        </div>
+                        <div class="speaking-indicator">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="reason-row" data-text="Pang-sampu, ibat-ibatin na ang polygamy. Lahat sila taken kasi kapag hindi taken lahat, may sabit, wasak sila. Kung silang babae lamang ang pwede manligaw, hindi ka mahihirapan magmahal ng tapat at totoo. Kung babae silang lahat, manlibog sila, gamit lang ng condom. Kasi dito malalawak at maiinit ang pagsasamahan ninyong lahat at dito rin titibay ang relasyon ninyo. Multiple wives gusto ko, ayoko na sa 1 is to 1, sinubukan ko na iyan ilang beses. Dapat babae lamang ang magdesisyon, matakot ka dapat, oo lagi ang sagot niya. Isang sagot, isang tanong: mahal mo ba ako o hindi? Kung hindi ang sagot niya, busted na kita, hayop ka.">
+                    <td class="reason-number">10</td>
+                    <td class="reason-content">
+                        <div>Kung babae silang lahat manlibog sila gamit lang ng condom. Kasi dito malalawak at maiinit ang pagsasamahan ninyong lahat at dito narin titibay ang relasyon ninyo multiple wives gusto ko ayoko na sa 1 is to 1 sinubukan ko nayan ilang beses dapat babae lamang ang magdesisyon matakot ka dapat oo lagi ang sagot nya isang sagot isang tanong mahal mo ba ako o hindi. Kung hindi ang sagot nya busted na kitang hayop ka. Kung si babae gusto nila akong ligawan 2 choices sure ka ba na tatagal tayo kung oo edi goods pero kung hindi kasalanan nya nayun concubinage polygamy kami pero sya adultery na may third party si ex monogamy at ex bigamy hayop sila kaya break na tayo at hindi kami break ni polygamy maraming trust issues masaya kapag sila na akin akin si ex ayawan na hindi ka sakin sya tanga hindi ako!!!! 
+</div>
+                        <div class="image-container">
+                            <img src="https://picsum.photos/seed/polygamy/300/300.jpg" alt="Polygamy" class="reason-image">
+                        </div>
+                        <div class="speaking-indicator">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </main>
+        
+        <footer>
+            <p>© 2026 Open Relationship Advocacy. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Text-to-speech functionality
+        let currentVoice = null;
+        let maleVoice = null;
+        let femaleVoice = null;
+        let isSpeaking = false;
+        let currentSpeakingRow = null;
+        
+        // Load voices
+        function loadVoices() {
+            const voices = speechSynthesis.getVoices();
+            
+            // Find Filipino/Tagalog voices if available
+            maleVoice = voices.find(voice => voice.lang.includes('tl') || voice.lang.includes('fil') || voice.name.includes('Filipino') || voice.name.includes('Tagalog')) || 
+                        voices.find(voice => voice.name.includes('Male')) || 
+                        voices[0];
+            
+            femaleVoice = voices.find(voice => voice.lang.includes('tl') || voice.lang.includes('fil') || voice.name.includes('Filipino') || voice.name.includes('Tagalog')) || 
+                          voices.find(voice => voice.name.includes('Female')) || 
+                          voices[1] || voices[0];
+            
+            // Default to male voice
+            currentVoice = maleVoice;
+        }
+        
+        // Initialize voices
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = loadVoices;
+        }
+        loadVoices();
+        
+        // Voice button event listeners
+        document.getElementById('maleVoiceBtn').addEventListener('click', function() {
+            currentVoice = maleVoice;
+            document.getElementById('maleVoiceBtn').classList.add('active');
+            document.getElementById('femaleVoiceBtn').classList.remove('active');
+        });
+        
+        document.getElementById('femaleVoiceBtn').addEventListener('click', function() {
+            currentVoice = femaleVoice;
+            document.getElementById('femaleVoiceBtn').classList.add('active');
+            document.getElementById('maleVoiceBtn').classList.remove('active');
+        });
+        
+        // Set default male voice button as active
+        document.getElementById('maleVoiceBtn').classList.add('active');
+        
+        // Reason row click event for text-to-speech
+        document.querySelectorAll('.reason-row').forEach(row => {
+            row.addEventListener('click', function() {
+                // Stop any ongoing speech
+                speechSynthesis.cancel();
+                
+                // Remove active class from all indicators
+                document.querySelectorAll('.speaking-indicator').forEach(indicator => {
+                    indicator.classList.remove('active');
+                });
+                
+                // Get the text to speak
+                const textToSpeak = this.getAttribute('data-text');
+                
+                // Create a new speech synthesis utterance
+                const utterance = new SpeechSynthesisUtterance(textToSpeak);
+                utterance.voice = currentVoice;
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                utterance.volume = 1;
+                
+                // Show speaking indicator
+                const indicator = this.querySelector('.speaking-indicator');
+                indicator.classList.add('active');
+                currentSpeakingRow = this;
+                
+                // When speech ends
+                utterance.onend = function() {
+                    if (currentSpeakingRow) {
+                        currentSpeakingRow.querySelector('.speaking-indicator').classList.remove('active');
+                    }
+                    isSpeaking = false;
+                };
+                
+                // Start speaking
+                speechSynthesis.speak(utterance);
+                isSpeaking = true;
+            });
+        });
+        
+        // Image hover effect with hue/saturation changes
+        document.querySelectorAll('.reason-image').forEach(img => {
+            img.addEventListener('mouseenter', function() {
+                this.style.filter = 'hue-rotate(90deg) saturate(150%)';
+                this.style.boxShadow = '0 0 20px rgba(255, 255, 255, 0.5)';
+            });
+            
+            img.addEventListener('mouseleave', function() {
+                this.style.filter = 'hue-rotate(0deg) saturate(100%)';
+                this.style.boxShadow = 'none';
+            });
+        });
+    </script>
+</body>
+</html>
